@@ -6711,10 +6711,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T06:08:14.006Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T06:08:14.006Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T06:15:04.826Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/how-to-unblock-a-shower-drain-safe-steps-6c1893e5.jpg",
+    "featuredImageAlt": "How to unblock a shower drain by removing hair and soap build-up."
   }
 ]
