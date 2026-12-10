@@ -6665,5 +6665,53 @@
     "updatedAt": "2026-11-25T06:03:00.025Z",
     "updatedBy": "joshua",
     "isHome": false
+  },
+  {
+    "id": "pg-413",
+    "path": "/cctv-drain-inspection-cost-sydney",
+    "type": "post",
+    "title": "Cctv Drain Inspection Cost Sydney",
+    "seoTitle": "Cctv Drain Inspection Cost Sydney",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-10T06:08:14.006Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T06:08:14.006Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-414",
+    "path": "/pipe-relining-cost-sydney",
+    "type": "post",
+    "title": "Pipe Relining Cost Sydney",
+    "seoTitle": "Pipe Relining Cost Sydney",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-10T06:08:14.006Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T06:08:14.006Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-415",
+    "path": "/how-to-unblock-a-shower-drain",
+    "type": "post",
+    "title": "How To Unblock A Shower Drain",
+    "seoTitle": "How To Unblock A Shower Drain",
+    "seoDescription": "",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-10T06:08:14.006Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T06:08:14.006Z",
+    "updatedBy": "gabriel"
   }
 ]
