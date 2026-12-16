@@ -6745,10 +6745,11 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-16T04:53:49.885Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-16T04:53:49.885Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-16T04:54:11.437Z",
+    "updatedBy": "joshua",
+    "noindex": true
   }
 ]
