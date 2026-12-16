@@ -6734,5 +6734,21 @@
     "createdBy": "gabriel",
     "updatedAt": "2026-12-10T06:29:40.114Z",
     "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-417",
+    "path": "/thank-you",
+    "type": "page",
+    "title": "Thank You | Sydney Blocked Drain Service",
+    "seoTitle": "Thank You | Sydney Blocked Drain Service",
+    "seoDescription": "Thanks for contacting Sydney Blocked Drain Service. A drain specialist will call you back. For an overflow or sewage backup, call (02) 8960 0868, answered 24 hours.",
+    "layout": "mockup",
+    "headerPartId": "header-3",
+    "footerPartId": "footer-3",
+    "status": "draft",
+    "createdAt": "2026-12-16T04:53:49.885Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-16T04:53:49.885Z",
+    "updatedBy": "joshua"
   }
 ]
