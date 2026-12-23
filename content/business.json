@@ -10,5 +10,10 @@
   "postcode": "2141",
   "country": "AU",
   "areaServed": "Sydney",
-  "openingHours": "Open 24 hours"
+  "openingHours": "Mo-Su 00:00-24:00",
+  "priceRange": "$$-$$$",
+  "latitude": "-33.85339460158449",
+  "longitude": "151.05405898650756",
+  "logo": "https://sydneyblockeddrainservice.com.au/uploads/sydney-blocked-drains-logo-4a1de2ff.jpg",
+  "image": "https://sydneyblockeddrainservice.com.au/uploads/blocked-drain-plumber-sydney-team.jpg"
 }
